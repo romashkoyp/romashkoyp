@@ -18,3 +18,4 @@
 ### Other projects:
 - [Armwrestling balance calculator](https://romashkoyp.github.io/strength_balance_calculator/) - A web tool for armwrestlers that evaluates biomechanics across key muscle groups and benchmarks performance against weight-class standards.
 - [Selvä Vastaus](https://selvavastaus.onrender.com/) - A linguistic search application built with Flask and SQLite that helps users locate Finnish words based on their suffixes.
+- [PoetryPunctuator](https://github.com/romashkoyp/PoetryPunctuator) - An offline Windows desktop application built with Python, FastAPI, and ONNX Runtime that restores punctuation in Russian poetry across `.docx` and `.txt` files while preserving word integrity and document formatting.
