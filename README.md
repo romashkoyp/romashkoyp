@@ -17,6 +17,7 @@
 - [Roomies App](https://roomies-frontend-fpzi.onrender.com/) - A fullstack room booking and administrative management system built with React, Redux, Node.js, Express, and PostgreSQL.
 
 ### Other projects:
+- **Book Translation Pipeline** - A Python document translation pipeline built with PyMuPDF, Google Cloud Translation API v3 (ZDR), and `python-docx` that extracts structured content from complex PDFs to .jsonl, runs resumable batch translations, and reconstructs editable `.docx` manuscripts while preserving tables, footnotes, and inline formatting.
 - [Armwrestling balance calculator](https://romashkoyp.github.io/strength_balance_calculator/) - A web tool for armwrestlers that evaluates biomechanics across key muscle groups and benchmarks performance against weight-class standards.
 - [Selvä Vastaus](https://selvavastaus.onrender.com/) - A linguistic search application built with Flask and SQLite that helps users locate Finnish words based on their suffixes.
 - [PoetryPunctuator](https://github.com/romashkoyp/PoetryPunctuator) - An offline Windows desktop application built with Python, FastAPI, and ONNX Runtime that restores punctuation in Russian poetry across `.docx` and `.txt` files while preserving word integrity and document formatting.
